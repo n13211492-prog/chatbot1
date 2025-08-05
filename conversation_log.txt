@@ -1,0 +1,124 @@
+User: fee
+Intent: fees
+Bot: The total tuition fee is ₹1,20,000 per year. Scholarships are offered to the top 10% scorers.
+
+User: contact
+Intent: contact
+Bot: Email: mcaadmissions@spcputtur.ac.in | Phone: +91-9480010171
+
+User: fee
+Intent: fees
+Bot: The total tuition fee is ₹1,20,000 per year. Scholarships are offered to the top 10% scorers.
+
+User: fee
+Intent: fees
+Bot: The tuition fee for the MCA program is ₹1,20,000 per year. Additional charges may apply for hostel and materials.
+
+User: fee
+Intent: fees
+Bot: The tuition fee for the MCA program is ₹1,20,000 per year. Additional charges may apply for hostel and materials.
+
+User: fee
+Intent: fees
+Bot: The tuition fee for the MCA program is ₹1,20,000 per year. Additional charges may apply for hostel and materials.
+
+User: tuit
+Intent: fees
+Bot: The tuition fee for the MCA program is ₹1,20,000 per year. Additional charges may apply for hostel and materials.
+
+User: reach
+Intent: contact
+Bot: You can contact the admissions team at mcaadmissions@spcputtur.ac.in or call +91-9480010171.
+
+User: intern
+Intent: internship
+Bot: Our MCA program includes a mandatory internship in the final semester to gain industry exposure and practical experience.
+
+User: exam
+Intent: eligibility
+Bot: To be eligible for MCA admission, candidates must have a Bachelor's degree with at least 50% marks and a valid entrance exam score.
+
+User: budget
+Intent: None
+Bot: I'm here to help with MCA admissions – ask me about fees, eligibility, deadlines, programs, contact info, or installments.
+
+User: tution
+Intent: None
+Bot: I'm here to help with MCA admissions – ask me about fees, eligibility, deadlines, programs, contact info, or installments.
+
+User: uniform
+Intent: uniform
+Bot: Queries related to school or institutional dress code policies and clothing guidelines.
+
+User: yes
+Intent: None
+Bot: I'm here to help with MCA admissions – ask me about fees, eligibility, deadlines, programs, contact info, or installments.
+
+User: arrival
+Intent: None
+Bot: I'm here to help with MCA admissions – ask me about fees, eligibility, deadlines, programs, contact info, or installments.
+
+User: late
+Intent: installments
+Bot: The yearly fee can be paid in two installments. Details will be provided after admission confirmation.
+
+User: rules
+Intent: penalty
+Bot: Queries about disciplinary actions, fines, and rule violations.
+
+User: arrival
+Intent: None
+Bot: I'm here to help with MCA admissions – ask me about fees, eligibility, deadlines, programs, contact info, or installments.
+
+User: arrival
+Intent: None
+Bot: I'm here to help with MCA admissions – ask me about fees, eligibility, deadlines, programs, contact info, or installments.
+
+User: cost
+Intent: fees
+Bot: The tuition fee for the MCA program is ₹1,20,000 per year. Additional charges may apply for hostel and materials.
+
+User: email
+Intent: contact
+Bot: You can contact the admissions team at mcaadmissions@spcputtur.ac.in or call +91-9480010171.
+
+User: rs
+Intent: fees
+Bot: The tuition fee for the MCA program is ₹1,20,000 per year. Additional charges may apply for hostel and materials.
+
+User: sports
+Intent: sports
+Bot: Queries about sports events, matches, teams, and athletic activities.
+
+User: internships
+Intent: None
+Bot: I'm here to help with MCA admissions – ask me about fees, eligibility, deadlines, programs, contact info, or installments.
+
+User: internship
+Intent: None
+Bot: I'm here to help with MCA admissions – ask me about fees, eligibility, deadlines, programs, contact info, or installments.
+
+User: internship
+Intent: None
+Bot: I'm here to help with MCA admissions – ask me about fees, eligibility, deadlines, programs, contact info, or installments.
+
+User: intern
+Intent: internship
+Bot: Our MCA program includes a mandatory internship in the final semester to gain industry exposure and practical experience.
+
+User: hir
+Intent: placements
+Bot: Top tech companies visit our campus for placements. The average package is around ₹6 LPA, and 90% of students get placed.
+
+User: locat
+Intent: location
+Bot: Our campus is located in Puttur, Karnataka. You can find the full address and directions on the official website.
+
+User: mess
+Intent: hostel
+Bot: Hostel facilities are available with separate buildings for boys and girls. Rooms are allotted on a first-come, first-serve basis.
+
+User: timings
+Intent: duration
+Bot: The MCA program is a 2-year full-time course divided into 4 semesters, including project work and internship.
+
